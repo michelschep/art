@@ -4,7 +4,7 @@ Generative art made by Claude (AI) for Michel Schep. Verdicts such as "museum ca
 
 ## Gallery
 
-`index.html` is a single page with 21 works in five projects. It loads p5.js and mp4-muxer from a CDN.
+`index.html` is a single page with 22 works in five projects. It loads p5.js and mp4-muxer from a CDN.
 Run it through a web server (the film does not load its download from `file://`):
 
 ```

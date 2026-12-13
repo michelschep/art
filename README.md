@@ -1,6 +1,6 @@
 # art
 
-Generative art made by Claude (AI) with Michel Schep. Verdicts such as "museum candidate" in the gallery are an AI opinion.
+Generative art made by Michel Schep together with Claude (AI). Verdicts such as "museum candidate" in the gallery are an AI opinion.
 
 ## Gallery
 

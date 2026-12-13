@@ -4,7 +4,7 @@ Generative art made by Michel Schep together with Claude (AI). Verdicts such as 
 
 ## Gallery
 
-`index.html` is a single page with 36 works in seven projects (three of them marked as rejected). It loads p5.js and mp4-muxer from a CDN.
+`index.html` is a single page with 37 works in seven projects (three of them marked as rejected). It loads p5.js and mp4-muxer from a CDN.
 Run it through a web server (the film does not load its download from `file://`):
 
 ```

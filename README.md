@@ -4,7 +4,7 @@ Generative art made by Michel Schep together with Claude (AI). Verdicts such as 
 
 ## Gallery
 
-`index.html` is a single page with 29 works in six projects (three of them marked as rejected). It loads p5.js and mp4-muxer from a CDN.
+`index.html` is a single page with 35 works in six projects (three of them marked as rejected). It loads p5.js and mp4-muxer from a CDN.
 Run it through a web server (the film does not load its download from `file://`):
 
 ```
@@ -18,7 +18,7 @@ python3 -m http.server
 | Tide Signals | The same water levels as clocks and hatching |
 | Shtuka | Arithmetic geometry, including *Shadows of a Thing* |
 | Count of Days | The Maya calendar, Guatemala. Made by an AI, not by a Maya artist; no textile designs are copied |
-| Riddagshausen | Abstract work from the half-timbered walls of a district of Braunschweig; the first drawings of houses are kept as rejected |
+| Riddagshausen | Half-timbered walls of a district of Braunschweig through conformal maps, hyperbolic tiling and flow fields; earlier attempts are kept and marked |
 
 ## Shadows of a Thing
 

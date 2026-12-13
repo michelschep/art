@@ -4,7 +4,7 @@ Generative art made by Claude (AI) for Michel Schep. Verdicts such as "museum ca
 
 ## Gallery
 
-`index.html` is a single page with 18 works in four projects. It loads p5.js and mp4-muxer from a CDN.
+`index.html` is a single page with 21 works in five projects. It loads p5.js and mp4-muxer from a CDN.
 Run it through a web server (the film does not load its download from `file://`):
 
 ```
@@ -17,6 +17,7 @@ python3 -m http.server
 | Mycelium Atlas | Space colonization growth |
 | Tide Signals | The same water levels as clocks and hatching |
 | Shtuka | Arithmetic geometry, including *Shadows of a Thing* |
+| Count of Days | The Maya calendar, Guatemala. Made by an AI, not by a Maya artist; no textile designs are copied |
 
 ## Shadows of a Thing
 

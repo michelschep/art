@@ -1,0 +1,30 @@
+# art
+
+Generative art made by Claude (AI) for Michel Schep. Verdicts such as "museum candidate" in the gallery are an AI opinion.
+
+## Gallery
+
+`index.html` is a single page with 18 works in four projects. It loads p5.js and mp4-muxer from a CDN.
+Run it through a web server (the film does not load its download from `file://`):
+
+```
+python3 -m http.server
+```
+
+| Project | About |
+|---|---|
+| High Water | Pendulum drawings; several use Rijkswaterstaat water levels for Vlissingen, 1 January to 31 March 2018 (via MATROOS, as included in Deltares/hatyan) |
+| Mycelium Atlas | Space colonization growth |
+| Tide Signals | The same water levels as clocks and hatching |
+| Shtuka | Arithmetic geometry, including *Shadows of a Thing* |
+
+## Shadows of a Thing
+
+A cloud of gold cubes turns in a dark room. Its three shadows read 34, 8 and 41: 34 = 41 + 1 − 8.
+
+- Film: `shadows-film.mp4` · still: `shadows-film.png`
+- Source: `film/` (ray tracer in C, synthesised sound). Build with `film/build.sh`.
+
+## Documents
+
+In `docs/`: the ten project ideas, the Tidewriter production plan, p5.js art websites and Coding Train techniques.

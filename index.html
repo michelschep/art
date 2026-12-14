@@ -2021,18 +2021,20 @@ function gumballs(p){
   // every strong quake is a ball; they are dropped in the order in which they happened
   const M=50, W=S-2*M, raw=Q.map(q=>Math.pow(1.85,q.m-6.8));
   const scale=Math.sqrt(W*W*.76/(Math.PI*raw.reduce((s,r)=>s+r*r,0)));
-  const balls=[], H=new Array(Math.ceil(W)+1);
-  const restY=(x,r)=>{ let y=S-M-r; for(const b of balls){ const dx=Math.abs(b.x-x), d=b.r+r; if(dx<d){ const yy=b.y-Math.sqrt(d*d-dx*dx); if(yy<y) y=yy; } } return y; };
+  // balls are kept in columns as wide as the biggest ball, so only neighbours need checking
+  const big=Math.max(...raw)*scale, cw=2*big, cols=Array.from({length:Math.ceil(S/cw)+1},()=>[]);
+  const restY=(x,r)=>{ let y=S-M-r; const c0=Math.max(0,Math.floor((x-r-big)/cw)), c1=Math.min(cols.length-1,Math.floor((x+r+big)/cw));
+    for(let c=c0;c<=c1;c++) for(const b of cols[c]){ const dx=Math.abs(b.x-x), d=b.r+r; if(dx<d){ const yy=b.y-Math.sqrt(d*d-dx*dx); if(yy<y) y=yy; } } return y; };
   const PAL=['#ff5d73','#ffb000','#2ec4b6','#f4f1de','#8e6cff','#ff7a1a'];
   let i=0;
   return ()=>{
-    for(let n=0;n<40&&i<Q.length;n++,i++){
+    for(let n=0;n<10&&i<Q.length;n++,i++){
       const r=raw[i]*scale; let bx=0, by=-1e9;
       for(let t=0;t<46;t++){ let x=M+r+p.random()*(W-2*r), y=restY(x,r);
         // let the ball roll as long as it can get lower
         for(let s=r*.6;s>.6;s*=.5) for(let go=0;go<8;go++){ const l=Math.max(M+r,x-s), h=Math.min(S-M-r,x+s), yl=restY(l,r), yh=restY(h,r); if(yl>y+.05&&yl>=yh){ x=l; y=yl; } else if(yh>y+.05){ x=h; y=yh; } else break; }
-        if(y>by){ by=y; bx=x; } if(t>10&&n%2) break; }
-      balls.push({x:bx,y:by,r});
+        if(y>by){ by=y; bx=x; } if(t>10&&i%2) break; }
+      cols[Math.floor(bx/cw)].push({x:bx,y:by,r});
       const c=PAL[Math.min(5,Math.floor(Q[i].month/108))];
       const dot=(x,y,rr,f)=>{ g.fillStyle=f; g.beginPath(); g.arc(x,y,rr,0,7); g.fill(); };
       dot(bx,by,r*.96,c);

@@ -4,7 +4,7 @@ Generative art made by Michel Schep together with Claude (AI). Verdicts such as 
 
 ## Gallery
 
-`index.html` is a single page with 62 works in eight projects (three of them marked as rejected). Every work carries a label from our own style hierarchy, shown under "Styles", where styles we have not tried yet are listed too. It loads p5.js and mp4-muxer from a CDN.
+`index.html` is a single page with 65 works in eight projects (three of them marked as rejected). Every work carries a label from our own style hierarchy, shown under "Styles", where styles we have not tried yet are listed too. It loads p5.js and mp4-muxer from a CDN.
 Run it through a web server (the film does not load its download from `file://`):
 
 ```
@@ -13,7 +13,7 @@ python3 -m http.server
 
 | Project | About |
 |---|---|
-| Style Spikes | The earthquakes of Fault Fur drawn sixteen times, each in another style and named after it: five on the map (Stipple, Voronoi, Contour, Glitch, Stained Glass) and five without it (Op Art, Ink Wash, Circle Packing, Truchet, Isometric), then three that look like a place or a material (Grove, Pond, Marbling), and three more styles (Falls, Ringing Globe, Magnitudes) |
+| Style Spikes | The earthquakes of Fault Fur drawn nineteen times, each in another style and named after it: five on the map (Stipple, Voronoi, Contour, Glitch, Stained Glass) and five without it (Op Art, Ink Wash, Circle Packing, Truchet, Isometric), then three that look like a place or a material (Grove, Pond, Marbling), and three more styles (Falls, Ringing Globe, Magnitudes) and three made of thick dots (Seed Head, Gumballs, Swell) |
 | High Water | Pendulum drawings; several use Rijkswaterstaat water levels for Vlissingen, 1 January to 31 March 2018 (via MATROOS, as included in Deltares/hatyan) |
 | Mycelium Atlas | Space colonization growth |
 | Tide Signals | The same water levels as clocks and hatching |

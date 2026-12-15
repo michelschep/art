@@ -4,7 +4,7 @@ Generative art made by Michel Schep together with Claude (AI). Verdicts such as 
 
 ## Gallery
 
-`index.html` is a single page with 67 works in sixteen projects (three of them marked as rejected). Every work carries a label from our own style hierarchy, shown under "Styles", where styles we have not tried yet are listed too. It loads p5.js and mp4-muxer from a CDN.
+`index.html` is a single page with 71 works in seventeen projects (three of them marked as rejected). Every work carries a label from our own style hierarchy, shown under "Styles", where styles we have not tried yet are listed too. It loads p5.js and mp4-muxer from a CDN.
 Run it through a web server (the film does not load its download from `file://`):
 
 ```
@@ -21,6 +21,7 @@ python3 -m http.server
 | Moving Legs | Shtuka legs drawn as an echo, a count and a journey (Echoing Legs, On the Circle, Excursion) |
 | Over the Integers | Number-theory ideas behind shtukas over the whole numbers: primes as loops (Closed Orbits), as threads (The Weave of Reciprocity) and as waves (Primes from Waves) |
 | Motion | A seamless loop of sand on a vibrating plate (Chladni Breath) |
+| Mandelbrot Redrawn | The Mandelbrot set bent by real data: Torn Set (earthquakes), Storm Plane (Atlantic hurricane tracks), Volcano Orbits and Set Planet (3D, volcanoes and the sea floor) |
 | In the Round | 3D works you can turn and zoom: Pearls (Apollonian soap bubbles), Fault Globe and Fault Pelt (the Earth in quake fur) and Knot Fur |
 | High Water | Pendulum drawings; several use Rijkswaterstaat water levels for Vlissingen, 1 January to 31 March 2018 (via MATROOS, as included in Deltares/hatyan) |
 | Mycelium Atlas | Space colonization growth |

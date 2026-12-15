@@ -4,7 +4,7 @@ Generative art made by Michel Schep together with Claude (AI). Verdicts such as 
 
 ## Gallery
 
-`index.html` is a single page with 79 works in twelve projects (three of them marked as rejected). Every work carries a label from our own style hierarchy, shown under "Styles", where styles we have not tried yet are listed too. It loads p5.js and mp4-muxer from a CDN.
+`index.html` is a single page with 86 works in fifteen projects (three of them marked as rejected). Every work carries a label from our own style hierarchy, shown under "Styles", where styles we have not tried yet are listed too. It loads p5.js and mp4-muxer from a CDN.
 Run it through a web server (the film does not load its download from `file://`):
 
 ```
@@ -18,6 +18,9 @@ python3 -m http.server
 | Beyond Flat | Carbon dioxide as a folded sheet (Folded Years) and great earthquakes as light under water (Forty Drops) |
 | Solar Years | 275 years of monthly sunspot numbers as loops around one Sun (Sun Crown) and as magnetic field lines (Field Lines) |
 | Unseen Forces | Physics as abstract models: electrons branching through a landscape (Branched Flow), frozen magnetic vortices (Frozen Vortices), a slice through a hydrogen atom (One Electron), a quantum particle in a box (Quantum Carpet) and a crystal of repelling electrons (Crowded Electrons) |
+| Moving Legs | Shtuka legs drawn as an echo, a count and a journey (Echoing Legs, On the Circle, Excursion) |
+| Over the Integers | Number-theory ideas behind shtukas over the whole numbers: primes as loops (Closed Orbits), as threads (The Weave of Reciprocity) and as waves (Primes from Waves) |
+| Motion | A seamless loop of sand on a vibrating plate (Chladni Breath) |
 | High Water | Pendulum drawings; several use Rijkswaterstaat water levels for Vlissingen, 1 January to 31 March 2018 (via MATROOS, as included in Deltares/hatyan) |
 | Mycelium Atlas | Space colonization growth |
 | Tide Signals | The same water levels as clocks and hatching |

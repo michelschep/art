@@ -3525,7 +3525,6 @@ function gouRain(p){
 
 /* ---- 4. Eight Pigments: the primes on a Sacks spiral, painted as dabs, one pigment per residue class mod 30 ---- */
 
-/* ---- 5. Sun Rings: 309 years of sunspots as the growth rings of a tree ---- */
 
 /* ---- 4b. Pendulum Brush: a damped harmonograph drawn by a brush whose bristles each see the pendulums a little late ---- */
 
@@ -3565,7 +3564,6 @@ function plLerp3(a,b,t){ return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2
 const PL_SEA=[[0,[120,235,225]],[300,[40,190,215]],[1500,[30,120,200]],[3500,[40,60,170]],[5500,[40,25,110]],[8000,[18,8,50]]];
 function plSea(d){ for(let i=1;i<PL_SEA.length;i++){ if(d<=PL_SEA[i][0]){ const a=PL_SEA[i-1],b=PL_SEA[i]; return plLerp3(a[1],b[1],(d-a[0])/(b[0]-a[0])); } } return PL_SEA[PL_SEA.length-1][1]; }
 
-/* ---- 1. Droste Planet: the world, mapped with a spiralling conformal map so that it contains itself without end ---- */
 
 /* ---- 2. Hyperbolic Earth: a piece of the sea floor folded into a {7,3} tiling of the Poincare disc ---- */
 function plHyper(p){
@@ -3605,7 +3603,6 @@ function plHyper(p){
     g.putImageData(im,0,0); return row>=S; };
 }
 
-/* ---- 3. Phase Planet: a complex function whose zeros are volcanoes and whose poles are earthquakes, on the stereographic Earth ---- */
 
 /* ---- 4. Loxodromes: every strong earthquake lies on a rhumb line, a spiral of constant bearing that runs from pole to pole ---- */
 function plLoxodromes(p){
@@ -3730,13 +3727,9 @@ function niHeatRidges(p){
   step.dispose=rig.dispose; return step;
 }
 
-/* ---- 2. ENSO Attractor: the index plotted against itself 8 and 16 months later, as one glowing ribbon in 3D ---- */
 
-/* ---- 3. Recharge Loops: the index against its own rate of change, the phase plane of the recharge oscillator ---- */
 
-/* ---- 4. Slosh Basin: a linear shallow-water model of the equatorial Pacific, four moments after a westerly wind burst ---- */
 
-/* ---- 5. Nino Tapestry: 77 years of the index as a cross-stitch sampler on aida cloth, 2026 not yet finished ---- */
 /* ---- 6. Nino Fur: 77 years as a pelt of hairs, one ring a year, one hair for every few days of the index ---- */
 function niFur(p){
   const g=p.drawingContext, S=SIZE, CX=S/2, CY=S/2, K=77, R0=70, R1=470, HPM=9, rnd=p.random.bind(p);
